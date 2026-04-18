@@ -12,9 +12,9 @@ public class Order {
 
     private String product;
 
-    private int quantity;
+    private Integer quantity;
 
-    private double price;
+    private Double price;
 
     private String status;
 
@@ -38,7 +38,7 @@ public class Order {
     }
 
     public void setProduct(String product) {
-        product = product;
+        this.product = product;
     }
 
     public int getQuantity() {
